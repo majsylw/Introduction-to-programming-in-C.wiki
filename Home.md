@@ -14,7 +14,7 @@
 
 # Introduction to programming in C
 
-## Spis treści
+## Table of contents
 * [Getting started - my first program](#getting-started)
 * [Comments - printf() - variables](#printf)
 * [Mathematical operators](#operatory)
