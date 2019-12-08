@@ -11,7 +11,7 @@
 * [Tablice](#tables)
 * [Wskaźniki](#pointers)
 
-<eng>
+
 # Introduction to programming in C
 
 ## Spis treści
