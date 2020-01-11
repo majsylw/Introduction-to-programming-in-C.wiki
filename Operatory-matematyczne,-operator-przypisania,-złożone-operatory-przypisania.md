@@ -1,1 +1,0 @@
-# Operatory matematyczne - operator przypisania - złożone operatory przypisania
