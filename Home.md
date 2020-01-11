@@ -6,7 +6,7 @@
 * [Dyrektywy preprocesora - interakcja z użytkownikiem](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Dyrektywy-preprocesora,-interakcja-z-użytkownikiem)
 * [Operatory matematyczne - operator przypisania - złożone operatory przypisania](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Operatory-matematyczne,-operator-przypisania,-złożone-operatory-przypisania)
 * [Instrukcje warunkowe](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/5.-Instrukcje-warunkowe,-switch)
-* [Pętle](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Pętle)
+* [Pętle](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/6.-Pętle)
 * [Tablice](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Tablice)
 * [Wskaźniki](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Wskaźniki)
 
