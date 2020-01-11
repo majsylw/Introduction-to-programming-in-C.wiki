@@ -1,1 +1,0 @@
-# Komentarze - printf() - zmienne i łańcuchowe
