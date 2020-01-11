@@ -3,6 +3,7 @@
 ## Spis treści
 * [Zaczynamy - pierwszy program](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/1.-Zaczynamy:-pierwszy-program)
 * [Komentarze - printf() - zmienne i typy danych](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Komentarze,-printf(),-zmienne-i-łańcuchowe)
+* [Dyrektywy preprocesora - interakcja z użytkownikiem](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Dyrektywy-preprocesora,-interakcja-z-użytkownikiem)
 * [Operatory matematyczne - operator przypisania - złożone operatory przypisania](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Operatory-matematyczne,-operator-przypisania,-złożone-operatory-przypisania)
 * [Instrukcje warunkowe](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Instrukcje-warunkowe)
 * [Switch](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Switch)
