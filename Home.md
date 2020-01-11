@@ -7,8 +7,8 @@
 * [Operatory matematyczne, porównania i logiczne](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/4.-Operatory-matematyczne,-porównania-i-logiczne)
 * [Instrukcje warunkowe](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/5.-Instrukcje-warunkowe,-switch)
 * [Pętle](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/6.-Pętle)
-* [Tablice](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Tablice)
-* [Wskaźniki](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Wskaźniki)
+* [Tablice](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/7.-Tablice)
+* [Wskaźniki](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/8.-Wskaźniki)
 
 
 # Introduction to programming in C
