@@ -1,15 +1,14 @@
 # Wstęp do programowania w C
 
 ## Spis treści
-* [Zaczynamy - pierwszy program](#zaczynamy)
-* [Komentarze - printf() - zmienne i łańcuchowe](#printf)
-* [Operatory matematyczne - operator przypisania - złożone operatory przypisania](#operatory)
-* [Instrukcje warunkowe](#if-statements)
-* [Switch](#switch-case)
-* [Pętle](#for-while-do-while)
-* [Łańcuchy znaków](#string)
-* [Tablice](#tables)
-* [Wskaźniki](#pointers)
+* [Zaczynamy - pierwszy program](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Zaczynamy---pierwszy-program)
+* [Komentarze - printf() - zmienne i łańcuchowe](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Komentarze,-printf(),-zmienne-i-łańcuchowe)
+* [Operatory matematyczne - operator przypisania - złożone operatory przypisania](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Operatory-matematyczne,-operator-przypisania,-złożone-operatory-przypisania)
+* [Instrukcje warunkowe](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Instrukcje-warunkowe)
+* [Switch](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Switch)
+* [Pętle](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Pętle)
+* [Tablice](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Tablice)
+* [Wskaźniki](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Wskaźniki)
 
 
 # Introduction to programming in C
@@ -21,6 +20,5 @@
 * [Conditional statements](#if-statements)
 * [Switch](#switch-case)
 * [Loops](#for-while-do-while)
-* [Strings](#string)
 * [Tables](#tables)
 * [Pointers](#pointers)
