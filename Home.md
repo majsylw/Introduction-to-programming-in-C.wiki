@@ -1,8 +1,8 @@
 # Wstęp do programowania w C
 
 ## Spis treści
-* [Zaczynamy - pierwszy program](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Zaczynamy---pierwszy-program)
-* [Komentarze - printf() - zmienne i łańcuchowe](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Komentarze,-printf(),-zmienne-i-łańcuchowe)
+* [Zaczynamy - pierwszy program](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/1.-Zaczynamy:-pierwszy-program)
+* [Komentarze - printf() - zmienne i typy danych](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Komentarze,-printf(),-zmienne-i-łańcuchowe)
 * [Operatory matematyczne - operator przypisania - złożone operatory przypisania](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Operatory-matematyczne,-operator-przypisania,-złożone-operatory-przypisania)
 * [Instrukcje warunkowe](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Instrukcje-warunkowe)
 * [Switch](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Switch)
