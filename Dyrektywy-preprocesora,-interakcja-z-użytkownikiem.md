@@ -1,0 +1,1 @@
+# Dyrektywy preprocesora, interakcja z użytkownikiem
