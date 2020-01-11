@@ -4,7 +4,7 @@
 * [Zaczynamy - pierwszy program](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/1.-Zaczynamy:-pierwszy-program)
 * [Komentarze - printf() - zmienne i typy danych](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/2.-Komentarze,-funkcja-printf(),-zmienne-i-ich-rodzaje)
 * [Dyrektywy preprocesora - interakcja z użytkownikiem](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Dyrektywy-preprocesora,-interakcja-z-użytkownikiem)
-* [Operatory matematyczne - operator przypisania - złożone operatory przypisania](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Operatory-matematyczne,-operator-przypisania,-złożone-operatory-przypisania)
+* [Operatory matematyczne, porównania i logiczne](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/4.-Operatory-matematyczne,-porównania-i-logiczne)
 * [Instrukcje warunkowe](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/5.-Instrukcje-warunkowe,-switch)
 * [Pętle](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/6.-Pętle)
 * [Tablice](https://github.com/majsylw/Introduction-to-programming-in-C/wiki/Tablice)
