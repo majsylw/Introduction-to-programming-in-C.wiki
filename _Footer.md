@@ -19,6 +19,6 @@
 [Laboratorium 12](https://github.com/majsylw/Introduction-to-programming-in-C/tree/2017/18/Laboratory%2012)<br>
 [Laboratorium 13](https://github.com/majsylw/Introduction-to-programming-in-C/tree/2017/18/Laboratory%2013)<br>
 
-### Zadania ogólne
+### Zadania ogólne - kolokwium końcowe
 [Laboratorium 14](https://github.com/majsylw/Introduction-to-programming-in-C/tree/2017/18/Laboratory%2014)<br>
 [Laboratorium 15](https://github.com/majsylw/Introduction-to-programming-in-C/tree/2017/18/Laboratory%2015)<br>
